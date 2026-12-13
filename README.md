@@ -11,5 +11,5 @@ I'm a developer focused on building clean, functional web applications. Currentl
 * **[Weather App](https://github.com)** — A lightweight web app that fetches and displays real-time weather data for any city using the OpenWeatherMap API.
 
 ### Get in Touch
-* **GitHub:** [@YOUR-USERNAME](https://github.com)
-* **Email:** your.email@example.com
+* **GitHub:** [@ishanthbattula-design](https://github.com)
+* **Email:** ishanthbattula@gmail.com
